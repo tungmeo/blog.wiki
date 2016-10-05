@@ -2,7 +2,9 @@ Kinh doanh giỏi và kiếm được nhiều tiền là câu chuyện của h�
 
 Từ tất cả các tài liệu tôi được biết, không tài liệu nào kể về những con người vĩ đại mà đề cao những kĩ năng của họ. Những con người ấy chỉ được đề cao những giá trị của sự quyết tâm, lòng trắc ẩn, danh dự, cam kết, lạc quan, hào phóng, nụ cười, yêu thương, ...
 
-Đó là những thứ chúng ta đều có và hằng ngày vẫn trao nhận lẫn nhau, dù ít dù nhiều. Nhưng ở những con người đạt được giá trị cuộc đời của họ, họ biết cách để những giá trị đó trở thành thói quen. Họ không hề phải để dành và cân nhắc khi nào phải thể hiện chúng, nó ở khắp nơi trong từng tế bào và hơi thở. Và giống như con đập được tích dần tới một cực điểm, họ vỡ òa thành cơn lũ không thể ngăn cản.
+Đó là những thứ chúng ta đều có và hằng ngày vẫn trao nhận lẫn nhau, dù ít dù nhiều. Chúng ta luôn biết cách tích trữ và điều hòa những giá trị này thành những dòng suối ổn định và mát lành, mang nguồn nước cho không chỉ bạn mà những người xung quanh. Nhưng đó không phải sự vĩ đại, vì một cái cây đổ cũng làm dòng suối bị chặn đứng.
+
+Ở những con người đạt được thành công lớn trong cuộc đời, họ biết cách để những giá trị đó trở thành thói quen. Họ không phải để dành hay cân nhắc khi nào phải thể hiện chúng, nó ở khắp nơi trong từng tế bào và hơi thở họ. Và giống những ngạch nước nhỏ liên tục tích chung một dòng, họ biến thành con sông, thành cơn lũ không thể ngăn cản.
 
 Cuốn sách "Người bán hàng vĩ đại nhất thế giới" đề cập tới những nguyên tắc để con người trở thành người bán hàng vĩ đại nhất, thành quả không gì khác chính là tìm thấy giá trị của cuộc đời mình. Đây là một cuốn sách bạn sẽ đọc hơn 200 trang, còn lại là ghi chép trong gần 50 trang còn lại, mỗi trang trong một tuần. Thực hiện xong điều này cũng là xong các nguyên tắc của cuốn sách - được hình ảnh hóa bằng 10 cuốn da dê trong câu chuyện vô cùng truyền cảm.
 
@@ -63,4 +65,4 @@ Hiphi mở chiếc hộp, thấy trong đó đựng mười cuốn da dê.
 Khẽ giật mình, Hiphi, giờ đã 80 tuổi quay lại thực tại sau khi thoáng nhớ lại câu chuyện của mình. Ông đã là người giàu nhất thế giới, ông đang điều hành việc cho đi toàn bộ tài sản của mình và chuẩn bị cho việc tìm người để trao lại chiếc hộp chứa mười cuốn da dê.
 
 
-#### Về nội dung mười cuốn da dê. Xin mời mở quyển sách.
+#### Về nội dung mười cuốn da dê. Xin mời mở sách.
