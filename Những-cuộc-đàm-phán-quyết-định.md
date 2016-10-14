@@ -23,3 +23,5 @@
  - Làm mất thể diện ng khác để họ nghi ngờ chính mình
 
  Mỗi người bắt đầu thảo luận với một tổ hợp thông tin riêng, cần chia sẻ & mở rộng để có tổ hợp thông tin chung. Quyết định cuối cùng đưa ra sẽ đạt khả năng đồng thuận cao.
+
+3. Trắc nghiệm để kiểm tra bản thân có nhược điểm nào trong thảo luận, và cần cải thiện ưu điểm nào nhất.
