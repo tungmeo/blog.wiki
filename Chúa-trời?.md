@@ -1,4 +1,4 @@
-Thiên chúa giáo là tôn giáo độc thần chỉ chung của Do thái giáo + Hồi giáo + Kitô giáo
+Chúa trời thường để chỉ vị thần tối cao của những tôn giáo độc thần, điển hình là Thiên chúa giáo - chỉ chung của Do thái giáo + Hồi giáo + Kitô giáo
 
 Ba tôn giáo này đều công nhận một tổ phụ là Abraham (chú ý Abraham không phải Thiên chúa, mà là tổ phụ - tức là cố nội của những người sáng lập ra các tôn giáo). Thiên chúa, nếu tồn tại thì đó là ai, còn ngược lại, nếu Thiên chúa không tồn tại, ai thực sự là người nghĩ ra hình ảnh Thiên chúa?
 
