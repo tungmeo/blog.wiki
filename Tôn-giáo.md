@@ -1,23 +1,68 @@
-1. Abraham (được Thiên chúa đổi tên từ Abra) được Thiên chúa giao ước phải coi Yahweh là Thiên chúa tối cao. Đổi lại Abraham được kêu gọi sẽ rời vùng đất Ur để tới Canaan, nơi đó Thiên chúa sẽ ban phước lành và con cháu Abraham sẽ trở thành dân tộc vĩ đại.
+Thiên chúa giáo là tôn giáo độc thần chỉ chung của Do thái giáo + Hồi giáo + Kitô giáo
 
-(Yahweh có thể là hình dung của El, vị thần trong Ancient Canaanite religion - đó là lý do vì sao Thiên chúa kêu gọi Abraham về Canaan. Yahweh (/ˈjɑːhweɪ/, or often /ˈjɑːweɪ/ in English; Hebrew: יהוה‎‎) was the national god of the Iron Age kingdoms of Israel (Samaria) and Judah.[2] His origins are mysterious, although they reach back to the early Iron Age and even the Late Bronze:[3] his name may have begun as an epithet of El, head of the Bronze Age Canaanite pantheon,[4] but the earliest plausible mentions are in Egyptian texts that place him among the nomads of the southern Transjordan.[5] In the oldest biblical literature he is a typical ancient Near Eastern "divine warrior" who leads the heavenly army against Israel's enemies;[6] he later became the main god of the Kingdom of Israel (Samaria) and of Judah,[7] and over time the royal court and temple promoted Yahweh as the god of the entire cosmos, possessing all the positive qualities previously attributed to the other gods and goddesses.[8][9] By the end of the Babylonian exile (6th century BCE), the very existence of foreign gods was denied, and Yahweh was proclaimed as the creator of the cosmos and the true god of all the world.[9])
+Ba tôn giáo này đều công nhận một tổ phụ là Abraham (chú ý Abraham không phải Thiên chúa, mà là tổ phụ - tức là cố nội của những người sáng lập ra các tôn giáo). Thiên chúa, nếu tồn tại thì đó là ai, còn ngược lại, nếu Thiên chúa không tồn tại, ai thực sự là người nghĩ ra hình ảnh Thiên chúa?
 
-2. Trước đó, vợ Abraham là Sarai chưa có con, theo truyền thống khi đó một người hầu gái là Hagar được dâng để hầu Abraham và sinh cho Abraham con trai tên Ishmael. Sarai hiếm muộn cư xử tệ bạc khiến Hagar bỏ đi. Thiên chúa thương tình hứa với Hagar rằng dòng dõi của Hagar sau này sẽ đông không thể đếm xuể. Nhưng sau này Hagar cùng con trai Ishmael vẫn rời khỏi gia đình Abraham mãi mãi.
+Thực tế là không ai biết cả, sự thật rất mù mờ bởi những gì nhân loại có thể biết đến chỉ là qua Kinh thánh - những cuốn kinh cổ của từng tôn giáo. Nhưng có còn hơn không, chúng ta hãy thử tìm hiểu các câu trả lời khả dĩ.
 
-Khi Abraham đi xuống tới Shechem, nơi đây Thiên Chúa hứa sẽ "ban đất này cho dòng dõi sau này của ngươi" (Isareal sau này). Lúc này Ishmael đã sinh ra nên không phải là dòng dõi được hứa, Sarai vẫn chưa có con. Đến thời điểm này, Thiên Chúa đổi tên Abram thành Abraham và Sarai thành Sarah khi Ngài lập giao ước cắt bao quy đầu (circumcision), (lễ cắt bao quy đầu vẫn được tuân giữ cho đến ngày nay trong vòng tín hữu Do Thái giáo và Hồi giáo). Đến thời điểm này, lời hứa Thiên Chúa dành cho Abraham được thông đạt chi tiết hơn, ấy là không chỉ dòng dõi của Abraham được "thêm nhiều quá bội" mà còn xác nhận dòng dõi này là do Sarah sinh ra. Như vậy, lời hứa của Thiên Chúa được ứng nghiệm qua Isaac, con của Sarah, mặc dù Ishmael sẽ trở nên một dân tộc lớn theo như lời Chúa hứa. Giao ước cắt bao quy đầu là cam kết song phương: nếu Abraham và hậu duệ tuân giữ giao ước thì Yahweh sẽ là Thiên Chúa của họ và sẽ ban cho họ đất hứa.
+Tôi đã tìm kiếm các tài liệu trên wikipedia, câu trả lời thuyết phục nhất tôi có thể tìm ra làm tôi shock: Nếu Chúa không có thật, thì có vẻ như tất cả là trò đùa của người Do Thái.
 
-3. Isaac sau đó sinh ra Jacob, sau Jacob đổi tên thành Israel và sản sinh ra mười hai chi phái, vẫn thường gọi là "những đứa con của Israel" sinh sống trên "miền đất hứa" - tên gọi khác của họ là Jews - tiếng Việt là người Do Thái.
+## Ba tôn giáo
 
-4.  Thiên Chúa đã "thử thách đức tin" Abraham nhiều lần, quan trọng nhất là lần Chúa đòi hỏi ông phải dâng con trai Isaac làm sinh tế. Thiên Chúa hứa ban xứ Isreal cho dòng dõi ông, và đây là lần đầu tiên có lời hứa ban xứ sở Israel cho dân Do Thái. Do Thái giáo miêu tả những đặc điểm của mỗi tổ phụ. Tính cách nổi bật của Abraham là lòng nhân ái. Vì lẽ đó, Do Thái giáo nhìn xem lòng nhân ái là tính cách cố hữu của dân tộc Do Thái.
+Hãy bắt đầu từ Abraham, người được Thiên chúa giao ước phải coi Thiên chúa là thần tối cao. Thiên chúa kêu gọi ông Ur để tới Canaan (vùng bao gồm Israel, Palestine, Lebanon, Jordan và Syria ngày nay), nơi đó Thiên chúa sẽ ban phước lành và con cháu Abraham sẽ trở thành dân tộc vĩ đại.
 
-5. Abraham là cha của Ishmael, mười hai con trai của Ishmael về sau trở thành những ông hoàng của sa mạc (nổi bật nhất là Nebaioth và Kedar), cùng với Midian, Sheba và các bộ tộc Ả Rập khác. Những ký thuật trong Sáng thế ký cho thấy dòng dõi của Isaac bị bao vây bởi các dân tộc anh em, thường là thù địch với nhau.
+Trước đó, vợ Abraham là Sarai chưa có con, theo truyền thống khi đó một người hầu gái là Hagar được dâng để hầu Abraham và sinh cho Abraham con trai tên Ishmael. Sarai hiếm muộn cư xử tệ bạc khiến Hagar bỏ đi. Thiên chúa thương tình hứa với Hagar rằng dòng dõi của Hagar sau này sẽ đông không thể đếm xuể. Nhưng sau này Hagar cùng con trai Ishmael vẫn rời khỏi gia đình Abraham mãi mãi.
 
-Những sách khác trong Kinh Thánh miêu tả một tình yêu đặc biệt Thiên Chúa dành cho Abraham. Ông thường được gọi là bạn của Thiên Chúa, hoặc chính Thiên Chúa gọi ông, "Abraham bạn ta".
+Trên đường Khi Abraham đi xuống tới Shechem, nơi đây Thiên Chúa hứa sẽ "ban đất này cho dòng dõi sau này của ngươi" (vùng Isareal sau này). Lúc này Ishmael đã sinh ra nên không phải là dòng dõi được hứa, Sarai vẫn chưa có con. Đến thời điểm này, lời hứa Thiên Chúa dành cho Abraham được thông đạt chi tiết hơn, ấy là không chỉ dòng dõi của Abraham được "thêm nhiều quá bội" mà còn xác nhận dòng dõi này là do Sarah sinh ra. Như vậy, lời hứa của Thiên Chúa được ứng nghiệm qua Isaac, con của Sarah, mặc dù Ishmael sẽ trở nên một dân tộc lớn theo như lời Chúa hứa.
 
-6. Dân Do Thái yên ấm tại miền đất hứa, coi Thiên chúa là vị thần tối cao - trở thành tôn giáo độc thần chính thức được ghi lại đầu tiên
+Con thứ hai của Abraham là Isaac sau đó sinh ra Jacob, sau Jacob đổi tên thành Israel và sản sinh ra mười hai chi phái, vẫn thường gọi là "những đứa con của Israel" sinh sống và lập vương quốc trên "miền đất hứa" được Thiên chúa hứa ban cho họ. Họ lập các đền thờ và trở thành tôn giáo đầu tiên: Do Thái giáo.
 
-7. Hậu duệ của Ishael sau này là Mudhamad được coi là hiện thân cuối cùng của chúa trong dòng dõi, thành lập nên đạo hồi.
+Còn người con cả, Ishmael khi rời khỏi gia đình Abraham, sau này con cháu của Ishmael trở thành những ông hoàng của sa mạc. Theo kinh thánh của Hồi giáo, hậu duệ của Ishmael là nhà tiên tri Muhammad, thiên sứ cuối cùng đại diện cho Thiên chúa, đã truyền lại toàn bộ thông điệp của Thiên chúa qua kinh [Qu'ran](https://en.wikipedia.org/wiki/Quran).
 
-8. Công giáo cũng thờ Thiên chúa, được hiện hữu qua thánh giá đóng đinh Jesus. Lịch sử công giáo ghi lại rải rác bởi những kinh sử của tác giả vô danh. Ít ỏi trong số đó có tên tuổi như nhà chép kinh sử Mosse (cũng là người từng cứu dân tộc Do Thái khỏi Ai Cập) ghi lại rằng Thiên chúa chính là bạn Abraham. Vì vậy Kitô  giáo cũng thờ một Thiên chúa giống Do Thái giáo và Hồi giáo.
+Lịch sử Kitô giáo ghi lại rải rác bởi những kinh sử của tác giả vô danh. Ít ỏi trong số đó có tên tuổi như nhà chép kinh sử Mosse (cũng là người từng cứu dân tộc Do Thái khỏi Ai Cập) ghi lại rằng Thiên chúa chính là bạn Abraham. Vì vậy Kitô  giáo cũng thờ một Thiên chúa giống Do Thái giáo và Hồi giáo. Có nguồn gốc từ niềm tin của người Do Thái rằng Thiên chúa hiện thân vào chúa Jesus (đấng Messiah) để cứu rỗi nhân loại.
 
-9. Ba tôn giáo này đc gọi chung là tôn giáo độc thần khởi nguồn từ Abraham.
+
+## Nếu Thiên chúa có tồn tại?
+
+Khỏi phải bàn - các quyển kinh đều đã đúng. Chúa đã tạo ra tất cả, thế giới vẫn hành và giờ người vẫn hiện hữu trong đức tin của nhân loài. Tuy nhiên có quá ít nhân chứng, không có gì bảo đảm rằng cuốn kinh chỉ là câu chuyện tưởng tượng của những kẻ sớm biết chữ.
+
+## Nếu Thiên chúa chỉ nằm trong tưởng tượng?
+
+Tôi nghĩ câu trả lời nằm ở câu chuyện giữa Thiên chúa và Abraham. Đầu tiên, vì sao Thiên chúa phải lập giao kèo với Abraham để kêu gọi ông về vùng Canaan để thờ phụng Người?
+
+Tại sao phải là Abraham? Tại sao phải là Canaan?
+
+Câu hỏi đầu tiên có vẻ dễ giải thích, một giả thiết hợp lý có thể là Abraham là một người có thật, đã thực hiện đúng chuyến đi từ Ur tới Cannan sinh sống. Người này có thể rất nổi tiếng và đã được mọi người biết đến. Vì vậy, một dân tộc nào đó ở vùng Canaan đã bám lấy câu chuyện của Abraham cho những câu chuyện riêng.
+
+Vùng Canaan, nơi trước đó những bộ lạc nơi đây thờ phụng những vị thần khác nhau, vì vậy quần thể này cũng có thể bị coi là đa thần giáo. Nếu các vị thần đi ra từ trí tưởng tượng thì đa thần giáo là một hệ quả rất hợp lý: vì nhu cầu giải thích tự nhiên, các nhóm người và bộ lạc có xu hướng tưởng tượng và đặt tên cho vị thần của mình. Khi có sự giao lưu giữa các nhóm, các vị thần cũng theo chân kết nối này đi vào danh sách chúa trời của một bộ lạc, vì vậy mà có rất nhiều vị thần. Xem thêm [Canaanite religions](https://en.wikipedia.org/wiki/Ancient_Semitic_religion), các vết tích chứng tỏ vùng Canaan gồm các bộ lạc thờ nhiều thần khác nhau đã được khảo cổ học phát hiện.
+
+Một lẽ tự nhiên, một tộc người sẽ chỉ tôn sùng nhất vị thần riêng và ban đầu của họ. Tới đây là giả thuyết đầy đủ của tôi: Một dân tộc nào đó ở vùng Canaan muốn "vị thần" của mình trở thành vị thần tối cao duy nhất. Để dễ dàng truyền tải điều này, một câu chuyện được sáng tác bám theo một sự việc có thật về chuyến đi nổi tiếng làm nên nguồn gốc dân tộc: Abraham ra đi từ Ur, tới Canaan vì giao kèo với Thiên chúa - thờ phụng duy nhất Người, đổi lại dòng dõi sau này trở nên hùng mạnh.
+
+Tóm lại con cháu của Abraham có thể là thật, họ tưởng tượng ra Thiên chúa sau đó và gắn ngược vào Abraham để làm vị thần trở nên gần gũi với nguồn gốc dân tộc. (Tôi thì bây giờ đang nghĩ tới Lạc Long Quân & Âu Cơ).
+
+Và tôi nghĩ dân tộc láu cá này là người Do Thái.
+
+**Lý do thứ nhất:** Trong câu chuyện này, người Do Thái là trung tâm và trả lời được tất cả các câu hỏi quan trọng của dân tộc?
+
+Họ là ai? - Thiên chúa tạo ra vũ trụ và loài người.
+
+Vì sao họ ở đây? - Vì đây là vùng đất được hứa tặng.
+
+Họ cần làm gì? - Thờ phụng Thiên chúa và sẽ hưởng sự thịnh vượng hùng cường như lời hứa.
+
+**Lý do thứ hai:** Trong kinh thánh của người Do Thái có bao gồm lịch sử bị nô lệ tại Ai Cập. Tại đó nhà tiên tri [Moses](https://en.wikipedia.org/wiki/Moses) đã được Thiên chúa kêu gọi giải cứu dân tộc thoát khỏi Ai Cập. Trong lời kêu gọi Moses đã được Thiên chúa tiết lộ tên của mình là [Yahweh](https://en.wikipedia.org/wiki/Yahweh). Hãy cùng nhìn lại [các tôn giáo cổ vùng Canaan](https://en.wikipedia.org/wiki/Ancient_Semitic_religion) và tìm kiếm từ khóa Yahweh, chúng ta sẽ thấy đây là tên một vị thần trong rất nhiều vị thần khác trong tổ hợp tôn giáo ở đây.
+
+Vậy giả thuyết của tôi có một cách nói khác: Một dân tộc thờ thần Yahweh ở vùng Canaan đã sáng tạo ra một câu chuyện gắn với chuyến đi có thực của Abraham (tên chính xác là Abra) để giải thích cho sự hiện hữu của vị thần khai sinh và chỉ ra con đường đi cho dân tộc là phụng sự Người. Dân tộc đó là người Do Thái.
+
+Cái tên Do Thái (Jew/Jewish) đến sau cái tên Israel. Vùng Israel xưa kia, mà trong câu chuyện trên là miền đất hứa của người Do Thái - những đứa con của Israel - cháu của Abraham. Trong lịch sử khảo cổ, ở đó đã có những bộ tộc sinh sống (trong phỏng đoán của tôi chính là các bộ tộc thờ Yahweh), có một thời điểm đen đủi cho họ đó là nằm ở giữa vùng giao tranh của các nền văn minh cực thịnh như [Assyrian](https://en.wikipedia.org/wiki/Neo-Assyrian_Empire), [Phoenecia](https://en.wikipedia.org/wiki/Phoenicia), [Ai cập](https://en.wikipedia.org/wiki/New_Kingdom_of_Egypt)..., họ bị cướp giết thậm tệ. Các dân tộc này phải đi tha hương khắp nơi để tránh giết chóc và đói kém. Nhiều văn tự trong thời kì này bắt đầu xuất hiện các từ Jew/Jewish, trong văn tự cổ của các dân tộc thù địch thì chỉ rõ Jew/Jewish là những kẻ tha hương mất nước, với ý miệt thị. Các bộ tộc nhỏ nhanh chóng bị đồng hóa ở những nơi họ đặt chân đến, trừ dân tộc đông đúc di cư sang Ai Cập tránh đói và bị bắt làm nô lệ, khi được giải phóng tiếp tục lang thang trong sa mạc. Có thể cái tên Jew/Jewish được đặt luôn cho dân tộc này. Tiếng Việt gọi là Do Thái.
+
+(Ở đây ý là Jew có thể là tên do các bộ lạc khác đặt cho các dân tộc mất nước, còn trong tôn giáo thì có thể Jew tự nhiên xuất hiện với nguồn gốc cao quý. Còn Israel là tên vùng đất được đặt theo truyền thuyết trong kinh thánh tôn giáo: vương quốc của những đứa con Israel - cháu của Abraham trong câu chuyện. Những cái tên có nguồn gốc rất ngẫu hứng nhưng sau lại được đặt cho một quốc gia và vùng đất)
+
+Về phần của Hồi giáo và Kitô giáo, khi sẵn một câu chuyện hợp lý và các hiện thân khác của thiên chúa Yahweh là Muhammad hay Jesus. Sẽ dễ dàng hơn để viết tiếp các cuốn kinh.
+
+## Kết luận
+
+Trên đây tôi vừa trình bày giả định của mình về nguồn gốc ba tôn giáo độc thần lớn nhất thế giới. Rằng trong trường hợp nếu Chúa trời không có thật, thì tất cả đều bước ra từ trí tưởng tượng của người Do Thái.
+
+Nếu giả định này là đúng thì có thể giải thích được một khía cạnh tại sao dân tộc Do Thái lại có trí tuệ và đức tin sâu sắc như vậy: đó là một sự vượt trội ngẫu nhiên - một dân tộc đã thành công trong nỗ lực kết nối vị thần trong tưởng tượng với thực tế  và đã thành công. Vị trí địa lý đen đủi và không đúng thời điểm khiến họ phải tha hương và cách duy nhất bảo tồn tinh thần dân tộc và trí tuệ là truyền lại trí tưởng tượng và niềm tin này. Họ có mặt may mắn là dân tộc vừa khai sinh vừa (buộc phải) lưu giữ lại những giá trị tri thức trong thời gian lâu nhất. Tích lũy này liệu có góp phần làm trí óc của người Do Thái trở thành vô địch?
+
+Note: Giả thuyết này của tôi làm cho xuất hiện của Ishmael (con cả của Abraham - sau này có hậu duệ sáng lập Hồi giáo) trở thành rắc rối không đáng có, nó sinh ra sự tranh chấp lời hứa Thiên chúa giữa con cả và con thứ hai của Abraham. Tôi chỉ có thể phỏng đoán rằng những người sáng tạo ra câu chuyện biết tới Ishmael sau khi đã viết xong và mọi người đã đọc, nên họ đính chính thêm chi tiết lòng vòng rằng Thiên chúa đưa ra lời hứa sau khi Ishmael ra đời nên lời hứa được tính cho Isaac. Phỏng đoán này tôi không có căn cứ cụ thể gì cả.
