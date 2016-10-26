@@ -16,7 +16,8 @@ Thứ hai, tôi tự nghĩ rằng mình là nạn nhân mà chưa hề đối ch
 Bạn thấy đấy, cảm xúc bùng lên thì chúng ta chỉ còn cách cong đít lên mà dập: tức giận công kích hoặc thấy lo lắng mà im lặng. Chúng ta chính thức đi ra khỏi việc chính: thảo luận để có sự tôn trọng, làm rõ những băn khoăn, thuyết phục để được tăng lương mà vẫn giữ được mối quan hệ tốt đẹp. Vấn đề vẫn sẽ còn nằm đó sờ sờ.
 
 ### Cuối tuần trước, tôi đọc xong cuốn sách "Những cuộc đàm phán quyết định"
-![](http://alphabooks.vn/images/stores/2014/01/24/nhung-cuoc-dam-phan-quyet-dinh-0.jpg)
+
+![](https://github.com/tungmeo/blog/raw/master/nhung-cuoc-dam-phan-quyet-dinh-0.jpg)
 
 Những vấn đề của tôi là những cuộc đàm phán/thảo luận gồm một lớn (thỏa thuận hợp tác công việc), một vừa vừa (thay đổi một tính chất công việc hiện tại) và một nhỏ (câu chuyện cư xử hằng ngày với gia đình). Nhưng chúng cùng có tính chất dấu mốc: Nó có thể đánh dấu thái độ, mức độ mới trong mối quan hệ giữa gia đình ba thế hệ tôi đang sống? Nó định hướng việc tôi có định dùng cách cũ (tiềm ẩn rủi ro là nguyên nhân của các thất bại trước đây) để thực hiện thỏa thuận tiếp theo trong im lặng hay không? Và nó quyết định việc liệu tôi có được tăng lương mà không hiểu sai hay tổn hại mối quan hệ với sếp trực tiếp?
 
